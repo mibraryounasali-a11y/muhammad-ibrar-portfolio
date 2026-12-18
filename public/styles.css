@@ -299,25 +299,43 @@ footer p{color:var(--dim);margin-top:8px;font-size:14px}
   .proj-grid{grid-template-columns:1fr}
 }
 @media (max-width:640px){
-  .section{padding:62px 16px}
-  .hero{padding:108px 16px 54px}
-  .hero-inner{gap:12px}
-  .hero-tag{font-size:12.5px}
-  .hero-btns .btn{padding:11px 15px;font-size:13px}
-  .hero-chips span{font-size:11px;padding:6px 10px}
-  .hero-avail{font-size:12px}
-  .hero-polaroid{max-width:none}
-  .polaroid{padding:7px 7px 10px}
-  .polaroid-cap{font-size:10.5px}
-  .rot-badge{font-size:8.5px;padding:7px 9px;top:-10px;right:-4px}
+  .section{padding:56px 16px}
+  .giant{font-size:clamp(32px,10.5vw,44px)}
+  .hero{padding:96px 16px 46px}
+  .hero-inner{grid-template-columns:minmax(0,56fr) minmax(0,44fr);gap:14px;align-items:start}
+  .kicker{font-size:9px;letter-spacing:.16em;margin-bottom:10px}
+  .hero-name .line1{font-size:clamp(27px,8.6vw,40px)}
+  .hero-name .line2{font-size:clamp(30px,9.4vw,44px)}
+  .hero-tag{font-size:12px;line-height:1.55;margin:12px 0 16px}
+  .hero-btns{flex-direction:column;align-items:stretch;gap:9px}
+  .hero-btns .btn{padding:11px 12px;font-size:12.5px;white-space:nowrap;width:100%}
+  .hero-chips{gap:6px;margin-top:14px}
+  .hero-chips span{font-size:10px;padding:5px 8px}
+  .hero-avail{font-size:11.5px;margin-top:12px}
+  .hero-polaroid{max-width:none;margin-left:0;transform:rotate(2deg)}
+  .polaroid{padding:6px 6px 8px}
+  .polaroid-cap{font-size:9px;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .rot-badge{font-size:7.5px;padding:6px 8px;top:-9px;right:2px;white-space:nowrap;letter-spacing:.08em}
+  .about-grid{grid-template-columns:1fr;gap:20px}
+  .about-photos .polaroid{max-width:290px;margin:0 auto}
+  .photo-toggle{justify-content:center;flex-wrap:wrap}
+  .toggle-btn{padding:8px 14px;font-size:12.5px}
+  .about-text h3{font-size:22px}
+  .about-text p{font-size:14px}
   .stats-row{grid-template-columns:repeat(2,minmax(0,1fr))}
   .form-row{grid-template-columns:1fr}
   .kpi-row{grid-template-columns:repeat(2,minmax(0,1fr))}
-  #chatBtn{padding:11px 15px;font-size:13.5px}
+  #chatBtn{padding:10px 13px;font-size:12.5px;bottom:14px;left:14px}
+  #toTop{bottom:14px;right:14px;width:40px;height:40px}
+  footer{padding-bottom:104px}
   .about-cards,.proof-grid{grid-template-columns:1fr}
-  .build-grid,.svc-grid,.tools-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  .build-grid,.svc-grid{grid-template-columns:1fr;gap:14px}
+  .tools-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  .build-card p,.svc-card p{font-size:14px}
+  .svc-card .btn,.pkg-card .btn{white-space:nowrap}
   .tool-card{padding:13px}
   .tool-badge{width:38px;height:38px;font-size:12.5px}
+  .tool-card h4{font-size:13px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
