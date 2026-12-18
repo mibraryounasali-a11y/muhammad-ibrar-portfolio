@@ -1,0 +1,441 @@
+{
+ "profile": {
+  "aboutBackground": "Final year BS Information Technology student at Baba Guru Nanak University, CGPA 3.53 up to the 6th semester. Completed CodeAlpha virtual internships in Full Stack Development and Artificial Intelligence. Hands-on development across web and mobile stacks: PHP and Laravel, Python and Django, Dart and Flutter, and modern JavaScript frontends.",
+  "aboutIntro": "I am a Full Stack Developer who works across the whole product: the interface a user touches, the backend that powers it, the database underneath, and the mobile app in their pocket.",
+  "approach": "Understand the problem first, design the data and the API, then build in small verified steps: implement, test, refine.",
+  "cvUrl": "assets/cv.pdf",
+  "email": "mibraryounasali@gmail.com",
+  "fiverr": "",
+  "github": "https://github.com/mibraryounasali-a11y",
+  "interests": "Backend architecture, REST API design, database modelling, cross platform mobile development with Flutter, and performance optimisation.",
+  "linkedin": "https://www.linkedin.com/in/m-ibrar-younas-ali-58ab45352",
+  "name": "Muhammad Ibrar",
+  "objectives": "To grow as a full stack engineer, ship products that real clients rely on, and keep mastering backend systems and mobile development.",
+  "philosophy": "Clean, modular, maintainable code wins. I build systems that are easy to extend, honest about what they do, and ready for real users.",
+  "rollNo": "BSITF23E35",
+  "statExp": "2 Internships",
+  "statProjects": "2+",
+  "statTechs": "30+",
+  "tagline": "I build modern web applications, powerful backend systems, scalable databases, and cross platform mobile applications.",
+  "title": "Full Stack Developer | Backend Engineer | Mobile App Developer",
+  "university": "Baba Guru Nanak University",
+  "whatsapp": "03069789224"
+ },
+ "skills": [
+  {
+   "category": "Programming Languages",
+   "description": "General purpose language for backends, scripting and automation.",
+   "id": 1,
+   "level": 85,
+   "name": "Python",
+   "sort": 0
+  },
+  {
+   "category": "Programming Languages",
+   "description": "Server side language powering dynamic websites and Laravel apps.",
+   "id": 2,
+   "level": 85,
+   "name": "PHP",
+   "sort": 1
+  },
+  {
+   "category": "Programming Languages",
+   "description": "High performance language for systems and problem solving.",
+   "id": 3,
+   "level": 75,
+   "name": "C++",
+   "sort": 2
+  },
+  {
+   "category": "Programming Languages",
+   "description": "The language behind Flutter for cross platform apps.",
+   "id": 4,
+   "level": 70,
+   "name": "Dart",
+   "sort": 3
+  },
+  {
+   "category": "Programming Languages",
+   "description": "The language of the web, frontend and beyond.",
+   "id": 5,
+   "level": 85,
+   "name": "JavaScript",
+   "sort": 4
+  },
+  {
+   "category": "Frameworks",
+   "description": "Elegant PHP framework for robust web applications and APIs.",
+   "id": 6,
+   "level": 85,
+   "name": "Laravel",
+   "sort": 5
+  },
+  {
+   "category": "Frameworks",
+   "description": "Google's UI toolkit for Android and iOS from one codebase.",
+   "id": 7,
+   "level": 70,
+   "name": "Flutter",
+   "sort": 6
+  },
+  {
+   "category": "Frameworks",
+   "description": "Batteries included Python framework for secure web backends.",
+   "id": 8,
+   "level": 80,
+   "name": "Django",
+   "sort": 7
+  },
+  {
+   "category": "Frontend Development",
+   "description": "Semantic structure for accessible, modern web pages.",
+   "id": 9,
+   "level": 90,
+   "name": "HTML5",
+   "sort": 8
+  },
+  {
+   "category": "Frontend Development",
+   "description": "Modern styling, layouts, animations and responsive design.",
+   "id": 10,
+   "level": 85,
+   "name": "CSS3",
+   "sort": 9
+  },
+  {
+   "category": "Frontend Development",
+   "description": "Utility first CSS for fast, consistent interfaces.",
+   "id": 11,
+   "level": 80,
+   "name": "Tailwind CSS",
+   "sort": 10
+  },
+  {
+   "category": "Frontend Development",
+   "description": "Component framework for responsive layouts at speed.",
+   "id": 12,
+   "level": 80,
+   "name": "Bootstrap",
+   "sort": 11
+  },
+  {
+   "category": "Backend Development",
+   "description": "Designing clean, versioned, well documented APIs.",
+   "id": 13,
+   "level": 85,
+   "name": "REST API Development",
+   "sort": 12
+  },
+  {
+   "category": "Backend Development",
+   "description": "Secure login, sessions, tokens and access control.",
+   "id": 14,
+   "level": 80,
+   "name": "Authentication",
+   "sort": 13
+  },
+  {
+   "category": "Backend Development",
+   "description": "Connecting third party services and payment gateways.",
+   "id": 15,
+   "level": 80,
+   "name": "API Integration",
+   "sort": 14
+  },
+  {
+   "category": "Backend Development",
+   "description": "Business logic, validation and data processing on the server.",
+   "id": 16,
+   "level": 85,
+   "name": "Server Side Programming",
+   "sort": 15
+  },
+  {
+   "category": "Database Management",
+   "description": "Reliable relational database for web applications.",
+   "id": 17,
+   "level": 85,
+   "name": "MySQL",
+   "sort": 16
+  },
+  {
+   "category": "Database Management",
+   "description": "Advanced open source relational database.",
+   "id": 18,
+   "level": 75,
+   "name": "PostgreSQL",
+   "sort": 17
+  },
+  {
+   "category": "Database Management",
+   "description": "Realtime NoSQL database for apps and live data.",
+   "id": 19,
+   "level": 70,
+   "name": "Firebase Firestore",
+   "sort": 18
+  },
+  {
+   "category": "Database Management",
+   "description": "Schemas, relationships and normalisation done right.",
+   "id": 20,
+   "level": 85,
+   "name": "Database Design",
+   "sort": 19
+  },
+  {
+   "category": "Database Management",
+   "description": "Indexes and query tuning for fast data access.",
+   "id": 21,
+   "level": 75,
+   "name": "Database Optimization",
+   "sort": 20
+  },
+  {
+   "category": "Development Tools",
+   "description": "Version control for safe, collaborative development.",
+   "id": 22,
+   "level": 80,
+   "name": "Git",
+   "sort": 21
+  },
+  {
+   "category": "Development Tools",
+   "description": "Code hosting, reviews and project collaboration.",
+   "id": 23,
+   "level": 80,
+   "name": "GitHub",
+   "sort": 22
+  },
+  {
+   "category": "Development Tools",
+   "description": "Primary editor with a tuned extension workflow.",
+   "id": 24,
+   "level": 90,
+   "name": "VS Code",
+   "sort": 23
+  },
+  {
+   "category": "Development Tools",
+   "description": "API testing, collections and documentation.",
+   "id": 25,
+   "level": 80,
+   "name": "Postman",
+   "sort": 24
+  },
+  {
+   "category": "Development Tools",
+   "description": "Containers for consistent dev and deployment environments.",
+   "id": 26,
+   "level": 65,
+   "name": "Docker",
+   "sort": 25
+  },
+  {
+   "category": "Development Tools",
+   "description": "Auth, hosting, storage and realtime backend services.",
+   "id": 27,
+   "level": 70,
+   "name": "Firebase",
+   "sort": 26
+  },
+  {
+   "id": 28,
+   "name": "React",
+   "category": "Frontend Development",
+   "level": 85,
+   "description": "Component based interfaces for fast, modern web applications.",
+   "sort": 100
+  },
+  {
+   "id": 29,
+   "name": "Next.js",
+   "category": "Frontend Development",
+   "level": 80,
+   "description": "React framework for production storefronts and web apps.",
+   "sort": 101
+  },
+  {
+   "id": 30,
+   "name": "System & Network Administration",
+   "category": "Systems & Security",
+   "level": 85,
+   "description": "Installing, configuring and maintaining systems and networks.",
+   "sort": 102
+  },
+  {
+   "id": 31,
+   "name": "Computer Networks",
+   "category": "Systems & Security",
+   "level": 85,
+   "description": "Network design, protocols and troubleshooting.",
+   "sort": 103
+  },
+  {
+   "id": 32,
+   "name": "Cyber Security",
+   "category": "Systems & Security",
+   "level": 82,
+   "description": "Security fundamentals, threats and defensive practices.",
+   "sort": 104
+  }
+ ],
+ "services": [
+  {
+   "description": "Complete frontend and backend website development.",
+   "hue": "#00c2ff",
+   "icon": "\ud83c\udf10",
+   "id": 1,
+   "sort": 0,
+   "title": "Full Stack Web Development"
+  },
+  {
+   "description": "Secure, scalable, and efficient backend solutions.",
+   "hue": "#8b5cf6",
+   "icon": "\ud83d\udda5\ufe0f",
+   "id": 2,
+   "sort": 1,
+   "title": "Backend Development"
+  },
+  {
+   "description": "Database architecture, integration, optimization, and management.",
+   "hue": "#22d3ee",
+   "icon": "\ud83d\uddc4\ufe0f",
+   "id": 3,
+   "sort": 2,
+   "title": "Database Development"
+  },
+  {
+   "description": "Custom Laravel applications and backend systems.",
+   "hue": "#f43f5e",
+   "icon": "\ud83d\udc18",
+   "id": 4,
+   "sort": 3,
+   "title": "PHP Laravel Development"
+  },
+  {
+   "description": "Cross platform Android and iOS applications using Flutter and Dart.",
+   "hue": "#38bdf8",
+   "icon": "\ud83d\udcf1",
+   "id": 5,
+   "sort": 4,
+   "title": "Flutter App Development"
+  },
+  {
+   "description": "Fixing website errors, broken functionality, backend issues, and performance problems.",
+   "hue": "#f59e0b",
+   "icon": "\ud83d\udee0\ufe0f",
+   "id": 6,
+   "sort": 5,
+   "title": "Website Bug Fixing"
+  },
+  {
+   "description": "REST APIs, third party integrations, and authentication systems.",
+   "hue": "#a78bfa",
+   "icon": "\ud83d\udd0c",
+   "id": 7,
+   "sort": 6,
+   "title": "API Development & Integration"
+  },
+  {
+   "description": "Technical support, website updates, optimization, and security improvements.",
+   "hue": "#34d399",
+   "icon": "\ud83d\udee1\ufe0f",
+   "id": 8,
+   "sort": 7,
+   "title": "Website Maintenance"
+  }
+ ],
+ "projects": [
+  {
+   "id": 2,
+   "title": "Premium 3D Developer Portfolio",
+   "description": "This portfolio itself: a futuristic 3D personal site with a 3D avatar, a virtual office assistant that gives a guided tour in English and Urdu, an editable Manage panel, and a backend contact inbox. Built in two stacks, Node.js with Express and PHP Laravel, sharing the same frontend.",
+   "category": "Web Application",
+   "tech": "Three.js, GSAP, Node.js, Express, Laravel",
+   "technologies": "Three.js, GSAP, Node.js, Express, Laravel",
+   "demoUrl": "",
+   "githubUrl": "https://github.com/mibraryounasali-a11y/premium-3d-portfolio",
+   "link": "",
+   "github": "https://github.com/mibraryounasali-a11y/premium-3d-portfolio"
+  },
+  {
+   "id": 3,
+   "title": "LUXE-AURELIA Fashion E-Commerce",
+   "description": "Premium multi-category fashion and lifestyle e-commerce platform with a luxury black and gold storefront, 10 categories, 70 seeded products in PKR, coupons, a full admin dashboard, and secure payments where an order is marked paid only after signed webhook verification.",
+   "category": "E-Commerce",
+   "tech": "Laravel, Next.js, MySQL, Sanctum, REST API",
+   "technologies": "Laravel, Next.js, MySQL, Sanctum, REST API",
+   "demoUrl": "",
+   "githubUrl": "",
+   "link": "",
+   "github": ""
+  }
+ ],
+ "timeline": [
+  {
+   "id": 1,
+   "kind": "Education",
+   "title": "BS Information Technology",
+   "org": "Baba Guru Nanak University (BGNU)",
+   "period": "Fall 2023 \u2013 Spring 2027",
+   "description": "Final year BSIT student, 7th semester in progress, CGPA 3.53 up to the 6th semester.",
+   "sort": 0
+  },
+  {
+   "id": 2,
+   "kind": "Experience",
+   "title": "Full Stack Development Intern",
+   "org": "CodeAlpha",
+   "period": "Jul 2026 \u2013 Aug 2026",
+   "description": "Completed a virtual internship in Full Stack Development and received a Letter of Recommendation certifying successful completion, analytical skills, and strong learning ability.",
+   "sort": 1
+  },
+  {
+   "id": 6,
+   "kind": "Experience",
+   "title": "Artificial Intelligence Intern",
+   "org": "CodeAlpha",
+   "period": "Jul 2026 \u2013 Aug 2026",
+   "description": "Completed a virtual internship in Artificial Intelligence and received a Letter of Recommendation certifying successful completion and practical AI learning.",
+   "sort": 2
+  },
+  {
+   "id": 4,
+   "kind": "Certification",
+   "title": "CodeAlpha Internship Completion",
+   "org": "CodeAlpha",
+   "period": "Aug 2026",
+   "description": "Letters of Recommendation for completed virtual internships in Full Stack Development and Artificial Intelligence.",
+   "sort": 4
+  },
+  {
+   "id": 5,
+   "kind": "Achievement",
+   "title": "Premium Fashion E-Commerce Platform",
+   "org": "LUXE-AURELIA",
+   "period": "Dec 2026",
+   "description": "Designed and built a complete multi-category fashion e-commerce platform with Laravel, Next.js and MySQL, including admin dashboard and webhook verified payments.",
+   "sort": 5
+  }
+ ],
+ "paymentSettings": {
+  "jazzcash": {
+   "enabled": true,
+   "number": "03069789224",
+   "title": "Younas Ali"
+  },
+  "nayapay": {
+   "enabled": true,
+   "number": "03064206482",
+   "title": "Muhammad Ibrar"
+  },
+  "easypaisa": {
+   "enabled": false,
+   "number": "",
+   "title": "",
+   "note": "Setup pending"
+  }
+ },
+ "messages": [],
+ "orders": []
+}

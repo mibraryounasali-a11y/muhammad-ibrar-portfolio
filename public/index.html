@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Ibrar | Full Stack Developer</title>
+<meta name="description" content="Muhammad Ibrar, Full Stack Developer. Modern web applications, powerful backend systems, scalable databases and cross platform mobile apps.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff7a1a'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Arial' font-weight='900' fill='%23070b1a' text-anchor='middle'%3EMI%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@1,600;1,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="loader"><div class="loader-ring"></div><p>LOADING PORTFOLIO</p></div>
+<div id="progressBar"></div>
+
+<header id="siteNav">
+  <a class="logo" href="#home">MUHAMMAD <span>IBRAR</span></a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#tools">Tools</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#book">Contact</a>
+    <button type="button" class="nav-admin" id="adminBtn">Admin</button>
+  </nav>
+  <div class="nav-right">
+    <a class="btn btn-orange nav-cta" href="#book">Book a Project</a>
+    <button type="button" class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-grid-bg"></div>
+  <div class="orb orb1"></div><div class="orb orb2"></div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="kicker reveal">FULL STACK DEVELOPER · LAHORE, PAKISTAN</p>
+      <h1 class="hero-name"><span class="line line1">MUHAMMAD</span><span class="line line2">Ibrar</span></h1>
+      <p class="hero-tag reveal">I build modern web applications, powerful backend systems, scalable databases, and cross platform mobile applications.</p>
+      <div class="hero-btns reveal">
+        <a class="btn btn-orange shine" href="#projects">View My Work</a>
+        <a class="btn btn-ghost" href="assets/cv.pdf" download>Download CV</a>
+      </div>
+      <div class="hero-chips reveal">
+        <span>Laravel</span><span>Flutter</span><span>React</span><span>REST APIs</span><span>MySQL</span>
+      </div>
+      <p class="hero-avail reveal"><span class="dot"></span> Available for projects</p>
+    </div>
+    <div class="hero-photo reveal">
+      <div class="polaroid hero-polaroid">
+        <img src="assets/photo-formal.png" alt="Muhammad Ibrar">
+        <p class="polaroid-cap">Muhammad Ibrar · Full Stack Developer</p>
+        <div class="rot-badge">OPEN TO WORK · OPEN TO WORK ·</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee"><div class="marquee-track" id="marqueeTrack"></div></div>
+
+<!-- WHAT I BUILD -->
+<section id="build" class="section cream">
+  <div class="wrap">
+    <p class="kicker dark reveal">MY CRAFT</p>
+    <h2 class="giant reveal">WHAT I <em>BUILD.</em></h2>
+    <div class="build-grid" id="buildGrid"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section cream about-sec">
+  <div class="wrap">
+    <p class="kicker dark reveal">GET TO KNOW ME</p>
+    <h2 class="giant reveal">ABOUT <em>ME.</em></h2>
+    <div class="about-grid">
+      <div class="about-photos reveal">
+        <div class="polaroid tilt-l">
+          <img id="aboutPhoto" src="assets/photo-formal.png" alt="Muhammad Ibrar">
+          <p class="polaroid-cap" id="aboutPhotoCap">Formal</p>
+        </div>
+        <div class="photo-toggle">
+          <button type="button" class="toggle-btn active" data-photo="formal">Formal</button>
+          <button type="button" class="toggle-btn" data-photo="traditional">Traditional</button>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <h3>HELLO, I'M <span>MUHAMMAD IBRAR</span></h3>
+        <p id="aboutIntro"></p>
+        <p id="aboutBackground"></p>
+        <p id="aboutApproach"></p>
+        <div class="stats-row" id="statsRow"></div>
+      </div>
+    </div>
+    <div class="about-cards" id="aboutCards"></div>
+  </div>
+</section>
+
+<!-- MY TOOLS -->
+<section id="tools" class="section dark">
+  <div class="wrap">
+    <p class="kicker reveal">MY STACK</p>
+    <h2 class="giant light reveal">MY <em>TOOLS.</em></h2>
+    <p class="sec-sub reveal">Skill levels are based on my projects, internships and coursework.</p>
+    <div class="filter-row reveal" id="skillFilters"></div>
+    <div class="tools-grid" id="toolsGrid"></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section cream">
+  <div class="wrap">
+    <p class="kicker dark reveal">WORK WITH ME</p>
+    <h2 class="giant reveal">SERV<em>ICES.</em></h2>
+    <div class="pkg-grid" id="pkgGrid"></div>
+    <h3 class="sub-head reveal">All Services</h3>
+    <div class="svc-grid" id="svcGrid"></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section dark">
+  <div class="wrap">
+    <p class="kicker reveal">SELECTED WORK</p>
+    <h2 class="giant light reveal">PROJ<em>ECTS.</em></h2>
+    <div class="proj-grid" id="projGrid"></div>
+  </div>
+</section>
+
+<!-- PROOF -->
+<section id="proof" class="section cream">
+  <div class="wrap">
+    <p class="kicker dark reveal">PROOF OF WORK</p>
+    <h2 class="giant reveal">CERTI<em>FICATES.</em></h2>
+    <div class="proof-grid" id="proofGrid"></div>
+    <h3 class="sub-head reveal">My Journey</h3>
+    <div class="timeline" id="timeline"></div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section id="book" class="section dark">
+  <div class="wrap">
+    <p class="kicker reveal">LET'S WORK TOGETHER</p>
+    <h2 class="giant light reveal">BOOK A <em>PROJECT.</em></h2>
+    <div class="book-grid">
+      <form id="bookForm" class="book-form reveal">
+        <div class="form-row">
+          <label>Your Name<input type="text" name="name" required placeholder="Your name"></label>
+          <label>Your Email<input type="email" name="email" required placeholder="you@example.com"></label>
+        </div>
+        <div class="form-row">
+          <label>Service
+            <select name="service" id="bookService"></select>
+          </label>
+          <label>Preferred Date<input type="date" name="date"></label>
+        </div>
+        <label>Project Details<textarea name="message" rows="4" required placeholder="Tell me about your project..."></textarea></label>
+        <button type="submit" class="btn btn-orange shine big" id="bookSubmit">Send Booking Request</button>
+        <p class="form-status" id="bookStatus"></p>
+      </form>
+      <div class="book-side reveal">
+        <div class="channel-card"><h4>WhatsApp</h4><p>Fastest reply, usually within hours.</p><a class="btn btn-ghost sm" href="https://wa.me/923069789224" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+        <div class="channel-card"><h4>Email</h4><p>mibraryounasali@gmail.com</p><a class="btn btn-ghost sm" href="mailto:mibraryounasali@gmail.com">Send Email</a></div>
+        <div class="channel-card"><h4>Check Payment Status</h4><p>Apna order reference likho, status foran milega.</p>
+          <div class="status-check"><input type="text" id="statusRef" placeholder="MI-XXXXXX"><button type="button" class="btn btn-orange sm" id="statusBtn">Check</button></div>
+          <p class="form-status" id="statusOut"></p>
+        </div>
+        <div class="channel-card"><h4>Profiles</h4><p><a href="https://github.com/mibraryounasali-a11y" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/m-ibrar-younas-ali-58ab45352" target="_blank" rel="noopener">LinkedIn</a></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p class="foot-name">MUHAMMAD <span>IBRAR</span></p>
+  <p>Full Stack Developer · BSIT, Baba Guru Nanak University</p>
+  <p class="foot-links"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#book">Book a Project</a></p>
+</footer>
+
+<button type="button" id="toTop" aria-label="Back to top">↑</button>
+<button type="button" id="chatBtn">Chat with Assistant</button>
+
+<!-- CHAT -->
+<div id="chatPanel" class="chat-panel">
+  <div class="chat-head"><b>Portfolio Assistant</b><button type="button" id="chatClose">×</button></div>
+  <div class="chat-msgs" id="chatMsgs"></div>
+  <div class="chat-chips">
+    <button type="button" data-q="skills">Skills</button>
+    <button type="button" data-q="services">Services</button>
+    <button type="button" data-q="price">Price</button>
+    <button type="button" data-q="contact">Contact</button>
+  </div>
+  <div class="chat-input"><input type="text" id="chatText" placeholder="Ask in English or Roman Urdu..."><button type="button" id="chatSend">Send</button></div>
+</div>
+
+<!-- PAYMENT MODAL -->
+<div class="modal" id="payModal">
+  <div class="modal-box">
+    <button type="button" class="modal-x" data-close="payModal">×</button>
+    <h3>Pay Advance</h3>
+    <div id="payStep1">
+      <label>Service<select id="payService"></select></label>
+      <label>Amount (PKR)<input type="number" id="payAmount" min="100" step="100" placeholder="5000"></label>
+      <label>Your Name<input type="text" id="payName" placeholder="Your name"></label>
+      <label>Your Email<input type="email" id="payEmail" placeholder="you@example.com"></label>
+      <div class="pay-methods" id="payMethods"></div>
+      <button type="button" class="btn btn-orange shine big" id="payCreate">Create Order</button>
+      <p class="form-status" id="payStatus1"></p>
+    </div>
+    <div id="payStep2" hidden>
+      <p class="pay-ref">Order Reference: <b id="payRef"></b></p>
+      <div class="pay-to" id="payTo"></div>
+      <p>Upar wale account par payment bhejo, phir apni Transaction ID yahan likho. Owner verify kar ke Paid mark karega.</p>
+      <label>Transaction ID<input type="text" id="payTxn" placeholder="e.g. 12345678901"></label>
+      <button type="button" class="btn btn-orange shine big" id="paySubmitTxn">Submit Transaction ID</button>
+      <p class="form-status" id="payStatus2"></p>
+    </div>
+    <div id="payStep3" hidden>
+      <p class="pay-done">Shukriya! Tumhari payment <b>Awaiting Verification</b> hai.</p>
+      <p>Reference <b id="payRef3"></b> se kabhi bhi status check kar sakte ho. Owner verify karte hi status Paid ho jayega.</p>
+      <button type="button" class="btn btn-ghost" data-close="payModal">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- ADMIN LOGIN -->
+<div class="modal" id="adminModal">
+  <div class="modal-box">
+    <button type="button" class="modal-x" data-close="adminModal">×</button>
+    <h3>Admin Login</h3>
+    <p class="dim" id="adminHint">Only the portfolio owner can open the dashboard.</p>
+    <label>Password<input type="password" id="adminPassword" placeholder="Admin password"></label>
+    <button type="button" class="btn btn-orange shine big" id="adminLoginBtn">Login</button>
+    <p class="form-status" id="adminStatus"></p>
+  </div>
+</div>
+
+<!-- ADMIN DASHBOARD -->
+<div id="dashView" hidden>
+  <div class="dash-head">
+    <h2>Admin Dashboard</h2>
+    <div><button type="button" class="btn btn-ghost sm" id="dashRefresh">Refresh</button> <button type="button" class="btn btn-orange sm" id="dashClose">Back to Site</button></div>
+  </div>
+  <div class="dash-tabs">
+    <button type="button" class="dash-tab active" data-tab="analytics">Analytics</button>
+    <button type="button" class="dash-tab" data-tab="inbox">Inbox <span id="dashUnreadBadge"></span></button>
+    <button type="button" class="dash-tab" data-tab="payments">Payments</button>
+    <button type="button" class="dash-tab" data-tab="manage">Manage</button>
+  </div>
+  <div id="tab-analytics" class="dash-tab-body">
+    <div class="kpi-row" id="kpiRow"></div>
+    <div class="chart-grid">
+      <div class="chart-card"><h4>Messages & Orders (14 days)</h4><div id="chartSeries"></div></div>
+      <div class="chart-card"><h4>Revenue (14 days)</h4><div id="chartRevenue"></div></div>
+      <div class="chart-card"><h4>Payments by Status</h4><div id="chartStatus"></div></div>
+      <div class="chart-card"><h4>Payments by Method</h4><div id="chartMethod"></div></div>
+    </div>
+    <div class="chart-card"><h4>Email Delivery</h4><div id="emailStats"></div><button type="button" class="btn btn-ghost sm" id="testEmailBtn">Send Test Email</button> <span id="testEmailOut"></span></div>
+    <div class="chart-card"><h4>Recent Activity</h4><div id="activityList"></div></div>
+  </div>
+  <div id="tab-inbox" class="dash-tab-body" hidden><div id="inboxList"></div></div>
+  <div id="tab-payments" class="dash-tab-body" hidden><div id="paymentsList"></div></div>
+  <div id="tab-manage" class="dash-tab-body" hidden>
+    <div class="chart-card"><h4>Payment Settings</h4><div id="paySettingsForm"></div><button type="button" class="btn btn-orange sm" id="savePaySettings">Save Payment Settings</button></div>
+    <div class="chart-card"><h4>Skill Levels</h4><div id="skillEditList"></div><button type="button" class="btn btn-orange sm" id="saveSkills">Save Skills</button></div>
+    <p class="form-status" id="manageStatus"></p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

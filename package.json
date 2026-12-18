@@ -1,0 +1,1 @@
+{"description":"Muhammad Ibrar portfolio, video style editorial design. Static frontend in public/, Vercel serverless API in api/.","engines":{"node":">=18"},"name":"muhammad-ibrar-portfolio","private":true,"scripts":{"dev":"node test/server.js","test":"node test/api.test.js && node test/render.test.js"},"version":"1.0.0"}
